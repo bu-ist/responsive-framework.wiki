@@ -1,3 +1,3 @@
 This repo is on the move! This is the new home of Responsive 2.0. We're currently in the process of moving issues, pull requests, and documentation over in preparation for open source. 
 
-If you're a member of BU's Interactive Design department, the old documentation is still visible [here](https://github.com/bu-ist/responsive-framework-1x/wiki). Please note any work on 1.0 (which will soon be deprecated and which we do not plan to open source) should continue in that repository.
+If you're a member of BU's Interactive Design department, the old documentation and all issues and pull requests are still visible [here](https://github.com/bu-ist/responsive-framework-1x/wiki). Please note any work on 1.0 (which will soon be deprecated and which we do not plan to open source) should continue in that repository.
