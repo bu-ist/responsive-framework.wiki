@@ -1,3 +1,13 @@
-This repo is on the move! This is the new home of Responsive 2.0. We're currently in the process of moving issues, pull requests, and documentation over in preparation for open source. 
+This Wiki contains several guides to help you get started working on Responsive Framework themes.
 
-If you're a member of BU's Interactive Design department, the old documentation and all issues and pull requests are still visible [here](https://github.com/bu-ist/responsive-framework-1x/wiki). Please note any work on 1.0 (which will soon be deprecated and which we do not plan to open source) should continue in that repository.
+* [Getting Started](https://github.com/bu-ist/responsive-framework/wiki/Getting-Started)
+* [Starting a new Child Theme](https://github.com/bu-ist/responsive-framework/wiki/Starting-a-New-Project)
+* [Updating Foundation in your Child Theme](https://github.com/bu-ist/responsive-framework/wiki/Pulling-in-Foundation-Updates)
+* [Framework Development and Release Workflows](https://github.com/bu-ist/responsive-framework/wiki/Framework-Development-and-Release-Workflows)
+
+Be sure to familiarize yourself with the [BU coding standards](https://github.com/bu-ist/coding-standards) prior to committing any code to our repositories.
+
+## New to Git?
+Responsive Framework and all of its child themes are hosted on Github. A working knowledge of Git is required to begin development.
+
+We've purchased a site license for [Tower](http://www.git-tower.com/), a very nice GUI client for Mac OS X. The Tower site has some [great documentation](http://git-tower.com/help/mac), including an [excellent guide on Git and version control in general](http://www.git-tower.com/learn/ebook/mac/introduction).
