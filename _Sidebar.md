@@ -1,9 +1,13 @@
 ### Welcome to Responsive!
 
 **Get started**
+-[[About this wiki]]
 - [Set up your development environment](https://github.com/bu-ist/responsive-framework/wiki/Getting-Started)
 - [[Starting a New Project]]
 - [[Flexi Migrations]]
+
+**Configuration**
+- [[Configure Grunt for Fun and Profit]]
 
 **Build child themes**
 - [Customize CSS](https://github.com/bu-ist/responsive-framework/wiki/Customizing-CSS-in-a-child-theme)
@@ -20,6 +24,7 @@
 - [Grid](https://github.com/bu-ist/responsive-framework/wiki/SASS-Grid)
 - [[Icon Font]]
 - [Troubleshooting and best practices](https://github.com/bu-ist/responsive-framework/wiki/SASS-best-practices)
+- [[CSS Classes]]
 
 **Javascript**
 - [Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/)
@@ -31,10 +36,16 @@
 - [Constants](https://github.com/bu-ist/responsive-framework/wiki/PHP-Constants)
 - [Functions](https://github.com/bu-ist/responsive-framework/wiki/PHP-Functions)
 - [Snippets](https://github.com/bu-ist/responsive-framework/wiki/PHP-Snippets)
+- [[Action Hooks]]
+- [[Filter Hooks]]
+
+**Templates**
+- [[Archive Sidebar Templates]]
 
 **Contribute to the framework**
 - [[Git Workflow]]
 - [[Framework Development and Release Workflows]]
+- [[Documentation Template]]
 - [[Testing your changes]]
 - [[Creating a new release]]
 - [[Migration Guide]]
