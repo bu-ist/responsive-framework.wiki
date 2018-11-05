@@ -227,3 +227,9 @@ in the admin.
 **Description:** Filters extra footer classes.
 
 **Useful for:** Adding classes to the footer.
+
+## `responsive_is_widget_empty` PENDING RELEASE
+
+**Description:** Filters the empty/not empty status of content for widget header information passed into the [`dynamic_sidebar_params` hook]( https://developer.wordpress.org/reference/hooks/dynamic_sidebar_params/).
+ 
+**Useful for:** Correcting incorrect widget class counts when widgets are empty.

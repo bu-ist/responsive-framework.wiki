@@ -1,4 +1,4 @@
-###Welcome to Responsive!
+### Welcome to Responsive!
 
 **Get started**
 - [Set up your development environment](https://github.com/bu-ist/responsive-framework/wiki/Getting-Started)
