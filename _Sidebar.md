@@ -7,6 +7,7 @@
 
 **Configuration**
 - [[Grunt tasks]]
+- [[Configure Grunt for Fun and Profit]]
 
 **Build child themes**
 - [[Customizing CSS in a child theme]]
@@ -41,6 +42,7 @@
 **Templates**
 - [[Archive Sidebar Templates]]
 - [[Narrow Templates]]
+- [[Changing Narrow Templates]]
 - [[Template Hierarchy]]
 
 **GitHub**
