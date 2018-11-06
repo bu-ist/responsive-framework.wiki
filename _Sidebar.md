@@ -24,7 +24,6 @@
 
 **Javascript**
 - [Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/)
-- [[Grunt Configuration]]
 
 **PHP**
 - [Coding Standards](https://github.com/bu-ist/coding-standards/blob/master/wordpress/README.md)
@@ -43,7 +42,6 @@
 - [[Archive Sidebar Templates]]
 - [[Narrow Templates]]
 - [[Template Hierarchy]]
-- [[Understanding get template part]]
 
 **GitHub**
 - [[Merging and Creating a Pull Request]]
@@ -71,7 +69,7 @@
 - [[Loading a Custom Build of Modernizr]]
 - [[Loading Modernizr in the Footer]]
 - [[Using Action Hooks To Output Markup]]
-- [[Understanding get_template_part()]]
+- [[Understanding get_template_part]]
 
 **BU Developer Resources**
 - [[Code Reviews]]
