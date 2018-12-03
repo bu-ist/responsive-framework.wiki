@@ -75,7 +75,7 @@ $ cd responsive-foundation
 $ git checkout develop
 ```
 
-To make changes to the Foundation files immediately visible while working on the Framework, you need to link the repositories together. Bower has a handy shortcut for this.
+To make changes to the Foundation files immediately visible while working on the Framework, you need to link the repositories together. NPM has a handy shortcut for this.
 
 ### Link the Foundation and Framework Repositories
 
@@ -92,19 +92,19 @@ This will let Bower know that you intend to create a link to the Foundation repo
 
 ```bash
 $ cd path/to/responsive-framework
-$ bower link responsive-foundation
+$ npm link responsive-foundation
 ```
 
-This will create a symlink to the Foundation repository in the `bower_components` directory where Bower would normally install it.
+This will create a symlink to the Foundation repository in the `node_modules` directory where NPM would normally install it.
 
 You can now run the `grunt` command on your responsive-framework folder and begin development.
 
-> **Why do we run `grunt` on responsive-framework if we're making changes in responsive-foundation?** By itself, all Foundation is is just a set of CSS. Just like CSS without HTML is sort of useless, Foundation without Framework isn't very helpful, because without Framework there is no Wordpress theme to see your CSS changes on. That's why no matter whether you're making changes to Framework or Foundation, you always have to run `grunt` on Framework, and you'll always need to commit and push *both* Foundation and Framework if you make a change to Foundation.
-
-> **Protip:** Doing something fancy, but need a link in node_modules instead? `npm link` instead! 
+> **Why do we run `grunt` on responsive-framework if we're making changes in responsive-foundation?** By itself, all Foundation is is just a set of CSS. Just like CSS without HTML is sort of useless, Foundation without Framework isn't very helpful, because without Framework there is no WordPress theme to see your CSS changes on. That's why no matter whether you're making changes to Framework or Foundation, you always have to run `grunt` on Framework, and you'll always need to commit and push *both* Foundation and Framework if you make a change to Foundation.
 
 ### Development Considerations
-For child theme development the Foundation files are referenced by tagged release in `bower.json` and pulled in via Bower for development. This ensures that everyone that clones a child theme is working off the same version of Foundation.
+For child theme development the Foundation files are referenced by tagged release in `package.json` and pulled in via NPM for development. This ensures that everyone that clones a child theme is working off the same version of Foundation.
+
+In some older themes, this is achieved with Bower instead, and follows the same setup, except using bower.json.
 
 For Framework development we establish that relationship manually using two separate repositories. __Always run `git pull` in both your Framework and Foundation working copies to ensure they are up-to-date before beginning development.__
 
