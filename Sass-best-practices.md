@@ -49,7 +49,7 @@ We won't bore you with the basics - that's what [this handy Sass guide](http://s
 Below is an example of how the same (NOT GOOD) rule could be written three ways. Notice how all three rulesets compile to the same thing, even though some *technically* adhere to the style guide. Just as you avoid overly specific selectors in CSS, you should avoid over-nesting in Sass.
 
 #### Try a live example
-<p class="sassmeister" data-gist-id="26622d07e2a3c3823c91" data-height="480" data-theme="tomorrow"><a href="http://sassmeister.com/gist/26622d07e2a3c3823c91">Play with this gist on SassMeister.</a></p><script src="http://cdn.sassmeister.com/js/embed.js" async></script>
+<p class="sassmeister" data-gist-id="26622d07e2a3c3823c91" data-height="480" data-theme="tomorrow"><a href="https://www.sassmeister.com/gist/26622d07e2a3c3823c91">Play with this gist on SassMeister.</a></p><script src="https://cdn.sassmeister.com/js/embed.js" async></script>
 
 ## The solution
 
