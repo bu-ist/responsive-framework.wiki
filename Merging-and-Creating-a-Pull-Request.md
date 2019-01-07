@@ -59,4 +59,5 @@ If you click on "Files" you can also see all of the files that are changing
 All of this combined makes this an ideal way for us to review changes
 For extra awesome, we can comment on the PR, which is good for discussion
 (You can even comment on specific lines in the files)
-So go ahead and create it, then assign Steve to the PR for review
+So go ahead and create it. If the pull request is for a child theme, send a review request to
+#code-reviews in Slack. If it is for Responsive, request a review from Steve and Ashley.
