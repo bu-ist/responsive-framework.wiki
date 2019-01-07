@@ -1,7 +1,6 @@
 This Wiki contains several guides to help you get started working on Responsive Framework themes.
 
 * [Getting Started](https://github.com/bu-ist/responsive-framework/wiki/Getting-Started)
-* [Starting a new Child Theme](https://github.com/bu-ist/responsive-framework/wiki/Starting-a-New-Project)
 * [Updating Foundation in your Child Theme](https://github.com/bu-ist/responsive-framework/wiki/Pulling-in-Foundation-Updates)
 * [Framework Development and Release Workflows](https://github.com/bu-ist/responsive-framework/wiki/Framework-Development-and-Release-Workflows)
 
