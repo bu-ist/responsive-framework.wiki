@@ -35,6 +35,7 @@
 - [[PHP Snippets]]
 - [[How to Use Hooks]]
 - [[Action Hooks]]
+= [[Using Action Hooks To Output Markup]]
 - [[Filter Hooks]]
 
 **Shortcodes**
@@ -49,7 +50,6 @@
 
 **GitHub**
 - [[Merging and Creating a Pull Request]]
-- [[hotfixes]]
 
 
 **Tasks**
