@@ -62,7 +62,7 @@ Next install Grunt development dependencies using Node Package Manager:
 $ npm install
 ```
 
-If you were working on a child theme you would run `bower install` here to install the Responsive Foundation package. This step is skipped for core framework development, as we need to work in a clone of the Foundation repository in order to commit changes to it.
+In some older child themes, you may also need to run `bower install` here to install the Responsive Foundation package. This step is skipped for core framework development, as we need to work in a clone of the Foundation repository in order to commit changes to it.
 
 #### Clone Responsive Foundation
 
@@ -75,20 +75,22 @@ $ cd responsive-foundation
 $ git checkout develop
 ```
 
+You can also do this in Tower by cloning the repository as usual.
+
 To make changes to the Foundation files immediately visible while working on the Framework, you need to link the repositories together. NPM has a handy shortcut for this.
 
 ### Link the Foundation and Framework Repositories
 
-Bower can be used to establish a link between the Framework and Foundation repositories during development.
+NPM can be used to establish a link between the Framework and Foundation repositories during development.
 
 Starting in the Foundation repository:
 
 ```bash
 $ cd path/to/responsive-foundation
-$ bower link
+$ npm link
 ```
 
-This will let Bower know that you intend to create a link to the Foundation repository. To actually create the link, change in to the Responsive Framework theme directory:
+This will let NPM know that you intend to create a link to the Foundation repository. To actually create the link, change in to the Responsive Framework theme directory:
 
 ```bash
 $ cd path/to/responsive-framework
@@ -122,13 +124,13 @@ The key point being -- you should never commit Framework changes that include as
 ## Release Workflow
 
 Every change to the Responsive Framework and Foundation must be tagged prior to production release.
-NOTE: ALL changes should be in develop. 
+NOTE: ALL changes should be in develop.
 
 * Ensure that the `develop` branches for both the Foundation and Framework repositories are up to date by running `git pull`.
 * Increment the version number in `package.json` and run `grunt version` to propagate the new version to project files (`functions.php`, and `style.scss`).
 * Recompile all static assets using `grunt build`.
 * Document all changes introduced in the new version in CHANGELOG.md.
-* Commit changes 
+* Commit changes
 * Create a new tag as you push as `Version bump to [version]`.
 * Merge changes from `develop` to `master`. (In Tower, be on `master` branch and drag `develop` onto `master`.)
 
