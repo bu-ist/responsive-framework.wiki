@@ -35,7 +35,7 @@
 - [[PHP Snippets]]
 - [[How to Use Hooks]]
 - [[Action Hooks]]
-= [[Using Action Hooks To Output Markup]]
+- [[Using Action Hooks To Output Markup]]
 - [[Filter Hooks]]
 
 **Shortcodes**
