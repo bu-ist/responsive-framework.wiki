@@ -20,7 +20,7 @@
 
 ---
 
-#Template structure in Responsive
+# Template structure in Responsive
 
 Responsive uses [template parts](https://codex.wordpress.org/Function_Reference/get_template_part) to make it easier for you to customize sections of Responsive in your child theme and to better reuse code. That means that **it's not always best to override the entire template as you normally do in child themes**. First, look for a template part that you can override and see if that fits your needs. If so, override that. If not, go ahead and override the template itself - just be aware you might have to override other things elsewhere throughout the theme too.
 
@@ -28,9 +28,9 @@ A common example is changing the layout of a site's navigation to show a custom 
 
 Keep this hierarchy in mind as you work on your theme. The higher up in the hierarchy you go, the more likely you'll have to make multiple changes on multiple templates... and the more likely something will surprise you later when you're about to launch. If you do override a template, be careful to check and make sure other templates behave the way you intend them to as well.
 
-#Available templates to override:
+# Available templates to override:
 
-##Global
+## Global
 - Site header: `header.php`
 - Site footer: `footer.php`
 	- Footer Sidebar: `sidebar-bottom.php`
@@ -39,14 +39,14 @@ Keep this hierarchy in mind as you work on your theme. The higher up in the hier
 - Search Results: `search.php`
 	- Nothing Found: `template-parts/content-none.php`
 
-##Navigation
+## Navigation
 - Default Layout: `template-parts/header.php`
 - No Navigation Layout: `template-parts/header-noNav.php`
 - Side Navigation Layout: `template-parts/header-sideNav.php`
 - Top Navigation Layout: `template-parts/header-topNav.php`
 	- Search Form Content: `searchform.php`
 
-##Pages
+## Pages
 - Default Page: `page.php`
 	- Default Page Content: `template-parts/content-page.php`
 	- Default Sidebar: `sidebar.php`
@@ -54,7 +54,7 @@ Keep this hierarchy in mind as you work on your theme. The higher up in the hier
 - Calendar List and Single Calendar Item: `page-templates/calendar.php`
 	- Calendar Sidebar: `sidebar-calendar.php`
 
-##Posts
+## Posts
 - News Listing: `page-templates/news.php`
 	- News Listing Content: `template-parts/content-news.php`
 - Single Post Template: `single.php`
@@ -65,7 +65,7 @@ Keep this hierarchy in mind as you work on your theme. The higher up in the hier
 	- Archive Content: `template-parts/content.php`
 - Blog Posts Index: `home.php`
 
-##Profiles
+## Profiles
 - Page Templates: Wrap around content templates below.
 	- Listing Template: `page-templates/profiles.php`
 	- Archive Template: `archive-profile.php`
@@ -83,9 +83,9 @@ Keep this hierarchy in mind as you work on your theme. The higher up in the hier
 
 ---
 
-#Common Templates to Add:
+# Common Templates to Add:
 
-##Front-Page (Homepage)
+## Front-Page (Homepage)
 1. Go to your site's `Settings` -> `Reading` and pick your *Static Front Page*.
 2. In your theme, add a root-level file called `front-page.php`. Typically you can duplicate `page.php`  (or copy it from Responsive Framework) and rename it.
 3. In `front-page.php`, edit the "template part" line to say `<?php get_template_part( 'template-parts/content', 'front' ); ?>

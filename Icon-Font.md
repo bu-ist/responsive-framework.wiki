@@ -2,7 +2,7 @@ A complete list of all available icons with categories and tags can be found on 
 
 <http://www.bu.edu/cdn/fonts/icons/bu-default-icons/specimen-icons.html>
 
-You can also view the SASS file at:
+You can also view the Sass file at:
 
 <https://github.com/bu-ist/responsive-foundation/blob/master/css-dev/burf-theme/_icons.scss>
 
@@ -14,7 +14,7 @@ You can also view the SASS file at:
 **Preferred method:** if using `burf-theme`, `@extend` the icon class you want to use.
 
 ```sass
-.yourCustomClass {
+.your-custom-class {
 	@extend %icon-action;
 }
 ```
@@ -22,7 +22,7 @@ You can also view the SASS file at:
 Alternately, you can hand-code the same thing:
 
 ```sass
-.yourCustomClass:before {
+.your-custom-class:before {
     font-family: "bu-default-icons";
     content: "\EE00";
 }
@@ -31,11 +31,11 @@ Alternately, you can hand-code the same thing:
 2) Directly in markup:
 
 ```css
-.yourCustomClass {
+.your-custom-class {
 	font-family: "bu-default-icons";
 }
 ```
 ```html
-<p>Look at this cool action icon <i class="yourCustomClass">&#60928;</i> we can use!</p>
+<p>Look at this cool action icon <i class="your-custom-class">&#60928;</i> we can use!</p>
 ```
 

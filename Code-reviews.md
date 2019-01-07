@@ -23,10 +23,10 @@
 
 # Guidelines for Contributors
 
-* You can open a pull request at any time, but please wait to assign a reviewer to your request until you're ready for feedback. 
+* You can open a pull request at any time, but please wait to assign a reviewer to your request until you're ready for feedback.
 * Try to keep pull requests small - fewer than 400 lines changed if possible.
 * You can ask for feedback at any time, and you can continue working while the review is going on as long as your changes are small - things like bug or CodeClimate fixes. Don't add new functionality after assigning someone to review.
-* If you need to keep working while waiting for review and you're dependent on that branch to move on, it's okay to make a new branch off the branch that's currently in review. 
+* If you need to keep working while waiting for review and you're dependent on that branch to move on, it's okay to make a new branch off the branch that's currently in review.
 * Work to resolve CodeClimate issues where possible, but don't go out of your way to resolve issues that are impossible or don't make sense. The reviewer will manually approve issues that you can't resolve.
 * If you see a CodeClimate issue that isn't your fault due to WordPress standard, an outside API, Responsive templates, or any other situation that's out of your control, explain the situation and ask your reviewer to manually approve.
 * Code reviews can proactively catch bugs, but ultimately it is your responsibility to test your code. **When you merge into master, especially on a site that's already launched, that is your promise that you've tested your code thoroughly and it is bug-free and ready for production use.** Reviewers are not responsible for testing your functionality.
@@ -35,7 +35,7 @@
 
 * Code reviews are very time sensitive and often close to deadlines. Do your best to do the review within the same day or find someone else who is able to review in a timely manner if you can't.
 * Code reviews are meant to be relatively quick, but don't rush them. Reviews tend to take anywhere from 5-60 minutes, with most reviews taking around 15 minutes. If your review is taking more than an hour, talk with the designer or developer about reducing the size of their pull request.
-* Watch for things a computer can't catch - better ways to do things, things going off standard, and potential bugs or security issues. 
+* Watch for things a computer can't catch - better ways to do things, things going off standard, and potential bugs or security issues.
 * Do your best to get your feedback in a single review. Don't request changes multiple times unless absolutely necessary.
 * Be mindful of times where code is out of the developer's control, and manually approve CodeClimate issues where necessary. If the issues are extensive, but entirely due to outside factors, don't worry about approving individual issues, just approve the entire thing.
 * When a change is **critical** and can't go out to a production site, mark your review as "Request changes".
@@ -43,27 +43,7 @@
 * If you are uncomfortable with a change going out as is, and neither of the above rules are true, consider approving with comments, but encouraging the author to open a new pull request with your suggested changes. You can file an issue as well so they don't forget and link to your original feedback. **Always check with the author on deadline and timing** before marking "Request changes" on this type of feedback.
 * If the code is functional, but there are small style improvements or suggestions for next time, mark your review as "Approved" and leave comments so the author can tackle as many of the improvements as are reasonable for their current timeline.
 * If you are happy with everything, mark your review as "Approved". **Never leave a comments-only review without explicitly approving or requesting changes.**
-* It's not required for you to review code outside your realm of expertise, but it's encouraged for you to take a quick look if you have time, especially if it's code that affects your review. 
-
-## Who?
-
-- ID Devs and Designers to review the Designers
-- ID Devs to review each other’s themes
-- IS&T To review the ID Devs Plugins
-- Rotation on who code reviews whom
-
-## When?
-
-- Very fast turn-around projects (emergency and editorial features)
-    - 3/4 of the way through the project, time permitting
-    - Finalize last of changes Post-launch, if need be
-    - Lessons for next time
-- Small Themes, Large Themes, and Plugins
-    - One week into the build - quick review: to nudge back on course
-    - Halfway through - in depth review: to identify major problems
-    - Week before launch: review, length dependent on previous review
-    - Post launch, if necessary (previous major changes)
-
+* It's not required for you to review code outside your realm of expertise, but it's encouraged for you to take a quick look if you have time, especially if it's code that affects your review.
 
 #### What to expect during your code review
 
@@ -130,7 +110,7 @@ Whoever is reviewing your code may also choose to make additional suggestions on
 - [ ] Code follows [Wordpress coding standards for PHP](https://make.wordpress.org/core/handbook/coding-standards/php/)
 - [ ] Code follows [additional Responsive Framework standards for PHP](https://github.com/bu-ist/coding-standards/blob/master/wordpress/README.md)
 - [ ] Code follows file naming conventions
-- [ ] Code is appropriately follows `functions.php` guidelines (https://github.com/bu-ist/responsive-framework/wiki/Functions-Guidelines) 
+- [ ] Code is appropriately follows `functions.php` guidelines (https://github.com/bu-ist/responsive-framework/wiki/Functions-Guidelines)
 - [ ] Code follows Responsi Framework file naming conventions (link)
 - [ ] New line issues (don't create new lines after `?>`)
 - [ ] If using CMB2: defaults are set on all metaboxes which aren't checked by an if statement on output
