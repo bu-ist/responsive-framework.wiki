@@ -150,7 +150,7 @@ sass: {
 },
 ```
 
-But this time, in your SASS, you'll have three files:
+But this time, in your Sass, you'll have three files:
 
 **_shortcodes.scss**
 ```sass

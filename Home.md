@@ -9,5 +9,3 @@ Be sure to familiarize yourself with the [BU coding standards](https://github.co
 
 ## New to Git?
 Responsive Framework and all of its child themes are hosted on Github. A working knowledge of Git is required to begin development.
-
-We've purchased a site license for [Tower](http://www.git-tower.com/), a very nice GUI client for Mac OS X. The Tower site has some [great documentation](http://git-tower.com/help/mac), including an [excellent guide on Git and version control in general](http://www.git-tower.com/learn/ebook/mac/introduction).

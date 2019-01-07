@@ -60,4 +60,6 @@ All of this combined makes this an ideal way for us to review changes
 For extra awesome, we can comment on the PR, which is good for discussion
 (You can even comment on specific lines in the files)
 So go ahead and create it. If the pull request is for a child theme, send a review request to
-#code-reviews in Slack. If it is for Responsive, request a review from Steve and Ashley.
+`#code-reviews` in Slack if you are a BU WebTeam member. If you are an outside contributor working
+on Responsive Framework or Foundation, request a review from Ashley Kolodziej, who will facilitate
+getting your pull request reviewed.
