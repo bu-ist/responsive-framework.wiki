@@ -16,6 +16,7 @@
 - [[Code patterns]]
 - [[Code reviews]]
 - [[Pulling in Foundation Updates]]
+- [[Merging and Creating a Pull Request]]
 
 **SASS**
 - [Coding Standards](https://github.com/bu-ist/coding-standards/tree/master/css-and-sass)
