@@ -18,7 +18,7 @@
 - [[Pulling in Foundation Updates]]
 - [[Merging and Creating a Pull Request]]
 
-**SASS**
+**Sass**
 - [Coding Standards](https://github.com/bu-ist/coding-standards/tree/master/css-and-sass)
 - [[Icon Font]]
 - [[Sass best practices]]
