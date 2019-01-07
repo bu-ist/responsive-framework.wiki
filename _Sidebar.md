@@ -7,7 +7,7 @@
 
 **Configuration**
 - [[Grunt tasks]]
-- [[Configure Grunt for Fun and Profit]]
+- [[Configure Grunt]]
 - [[Grunt: Replacing ruby sass with node sass]]
 
 **Build child themes**
