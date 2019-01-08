@@ -88,9 +88,6 @@ Update the following files with these items:
 - [ ] `Theme Name:` Replace "Responsive Child Starter" with the theme name you want to show in the Wordpress admin. Use this convention: Your Name Here (R)
 - [ ] `Description:` Replace "Enter child theme description here" with the description you want to show in the Wordpress admin. Use this convention: A Responsive Framework child theme for Your Theme Name
 
-##### `functions.php`
-- [ ] Update the `define( 'RESPONSIVE_THEME_VERSION', '1.0.0' );` statement to reflect the version of the Responsive Framework you'd like to use. Usually, this is the current version. [See version notes here.](https://github.com/bu-ist/responsive-framework-1x/blob/master/CHANGELOG.md)
-
 ##### `package.json`
 - [ ] `"name":` Replace "responsive-child-starter" with your theme name (r-yournamehere)
 - [ ] `"description":` Replace "A starting point for Responsive Framework child themes." with the same description you used above
@@ -111,7 +108,7 @@ Don't forget to add a screenshot of the final design! No one likes to see an emp
 
 ####Install development dependencies
 
-Just as you should always get the newest version of the starter theme, you should always get the latest version of Node Package Manager, Bundler, and Bower.
+Just as you should always get the newest version of the starter theme, you should always get the latest version of your dependencies by running `npm install`.
 
 In Terminal:
 
@@ -122,9 +119,7 @@ Change to the folder that holds your theme code. You can do this by typing `cd`,
 Press enter, then run the following commands one by one:
 
 ```
-sudo npm install
-bundle install
-bower install
+npm install
 ```
 This will install your dependencies. Once everything has successfully installed, run the following command:
 ```
