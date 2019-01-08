@@ -106,7 +106,7 @@ Don't forget to add a screenshot of the final design! No one likes to see an emp
 
 > **What about bower_components?** You don’t need to update anything within the bower_components folder. These are files the rest of your theme is dependent on. In general, it’s best to leave these files alone so that you can update the Responsive framework without worrying about overwriting something you’ve done.
 
-####Install development dependencies
+#### Install development dependencies
 
 Just as you should always get the newest version of the starter theme, you should always get the latest version of your dependencies by running `npm install`.
 
