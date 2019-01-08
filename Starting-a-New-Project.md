@@ -88,10 +88,6 @@ Update the following files with these items:
 - [ ] `Theme Name:` Replace "Responsive Child Starter" with the theme name you want to show in the Wordpress admin. Use this convention: Your Name Here (R)
 - [ ] `Description:` Replace "Enter child theme description here" with the description you want to show in the Wordpress admin. Use this convention: A Responsive Framework child theme for Your Theme Name
 
-##### `bower.json`
-- [ ] Replace "responsive-child-starter" with your theme name (r-yournamehere)
-- [ ] Replace `develop` in the dependencies line with the number of the [latest release of Responsive Foundation](https://github.com/bu-ist/responsive-foundation/releases). For example, if the latest version number is `1.4.0`, your line might look like this: https://github.com/bu-ist/r-sed/blob/master/bower.json
-
 ##### `functions.php`
 - [ ] Update the `define( 'RESPONSIVE_THEME_VERSION', '1.0.0' );` statement to reflect the version of the Responsive Framework you'd like to use. Usually, this is the current version. [See version notes here.](https://github.com/bu-ist/responsive-framework-1x/blob/master/CHANGELOG.md)
 
