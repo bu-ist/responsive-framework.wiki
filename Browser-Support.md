@@ -1,7 +1,7 @@
 Specific browser support can always be modified in the package.json file. See
 [browserslist official documentation](https://github.com/browserslist/browserslist).
 
-## Autoporefixer
+## Autoprefixer
 
 The [autoprefixer js library](https://github.com/postcss/autoprefixer) has a
 method to output the targeted list of browsers based on the current browserslist
