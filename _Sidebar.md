@@ -6,6 +6,7 @@
 - [[Flexi Migrations]]
 
 **Configuration**
+- [[Browser Support]]
 - [[Grunt tasks]]
 - [[Configure Grunt]]
 - [[Grunt: Replacing ruby sass with node sass]]
