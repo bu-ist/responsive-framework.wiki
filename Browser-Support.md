@@ -1,5 +1,3 @@
-# Browser Support
-
 Specific browser support can always be modified in the package.json file. See
 [browserslist official documentation](https://github.com/browserslist/browserslist).
 
