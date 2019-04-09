@@ -1,0 +1,1 @@
+This documentation has been moved to the bu-responsive-customizations repository at https://github.com/bu-ist/bu-responsive-customizations/wiki/Configure-Grunt as part of our open source initiative, and will be deleted on July 1st, 2019. Please update your bookmarks accordingly.
