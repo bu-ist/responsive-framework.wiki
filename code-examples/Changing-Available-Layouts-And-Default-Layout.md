@@ -6,6 +6,7 @@ Responsive Framework ships with four layout options by default:
 - `top-nav`
 - `side-nav`
 - `no-nav`
+- `mega-nav`
 
 `default` is the default option when:
 
