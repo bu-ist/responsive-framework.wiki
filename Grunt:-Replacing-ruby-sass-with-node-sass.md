@@ -52,6 +52,12 @@ If your Gemfile only has ruby sass specified in it, it may be deleted. If there'
 
 Most repos might not have any other gems required, so usually these two files (Gemfile and Gemfile.lock) can be deleted.
 
+### Remove Gemfile references
+
+Remove the following line from `hooks/post-merge`:
+
+`check_run Gemfile "bundle install"`
+
 ### A note about package.json and Gemfiles
 
 If the Gemfiles are deleted, we can also change our `package.json`'s postinstall script line to remove the `bundler install` portion, since there are no gems to install.
