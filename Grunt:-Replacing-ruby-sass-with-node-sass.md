@@ -11,7 +11,7 @@ We need to remove [grunt-contrib-sass](https://github.com/gruntjs/grunt-contrib-
 To remove the package, open up a terminal session and navigate to your repo. Once in the root of your repo, run the following command:
 
 ```
-npm uninstall grunt-contrib-sass
+npm uninstall grunt-contrib-sass --save-dev
 ```
 
 ## Step 2: Add grunt-sass
