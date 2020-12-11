@@ -58,7 +58,7 @@ Defines a sidebar position. Disables the option in the Customizer.
 
 Specifies the responsive layout. Disables the option in the Customizer.
 
-**Allowed values:**: `default`, `top-nav`, `side-nav`, `no-nav`.
+**Allowed values:**: `default`, `top-nav`, `side-nav`, `no-nav`, `mega-nav`.
 
 **Note:** Child themes can filter these allowed values.
 
