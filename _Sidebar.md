@@ -2,7 +2,8 @@
 
 **Get started**
 - [[About this wiki]]
-- [[Getting Started]] Set up your development environment
+- [[Getting Started]] 
+- [[Set up your development environment]]
 - [[Flexi Migrations]]
 
 **Configuration**
