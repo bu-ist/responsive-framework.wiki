@@ -19,7 +19,7 @@ This guide details the development and release workflows put in place to help ma
 * The http://id-presents.cms-devl.bu.edu sandbox should always use the current stable release of Responsive Framework, consistent with production.
 * Always run `git pull` in your local Framework and Foundation repositories when beginning development.
 * All development for both the Framework and Foundation files should occur in the `develop` branch, or in [specialized topic branches](http://www.git-tower.com/learn/ebook/mac/branching-merging/branching-workflows) that get merged into `develop`.
-* New releases are created by merging changes from the `develop` branch into the `master` branch and generating a new version tag (e.g. 1.2.3).
+* New releases are created by merging changes from the `develop` branch into the `main` branch and generating a new version tag (e.g. 1.2.3).
 * Releases follow [semantic versioning](http://semver.org/) conventions.
 
 ## Development Workflow
