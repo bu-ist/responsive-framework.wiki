@@ -39,7 +39,7 @@ All other environments, including http://id-presents.cms-devl.bu.edu, should use
 
 Core framework development follows a similar workflow to child themes, but adds a bit of special sauce to support modifying Foundation source files in parallel.
 
-1. Clone both the [Framework](https://github.com/bu-ist/responsive-framework) and [Foundation](https://github.com/bu-ist/responsive-foundation/) repositories.
+1. Clone both the Framework ( [2x](https://github.com/bu-ist/responsive-framework) or [3x](https://github.com/bu-ist/responsive-framework-3x) ) and [Foundation](https://github.com/bu-ist/responsive-foundation/) repositories.
 2. Determine the branch to checkout:
   - Checkout the `develop` branch in each repository if working on the latest version. 
   - If working on an update to an older release of Foundation such as 3x, or 4x the `develop` branch is no longer appropriate as it is farther ahead. Instead you'll need to create a branch from a previous release, such as from a tag. This will require using `git` on the command line as `Tower` does not appear to have a way of creating that. 
