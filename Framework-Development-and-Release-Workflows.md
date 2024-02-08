@@ -40,11 +40,14 @@ All other environments, including http://id-presents.cms-devl.bu.edu, should use
 Core framework development follows a similar workflow to child themes, but adds a bit of special sauce to support modifying Foundation source files in parallel.
 
 1. Clone both the [Framework](https://github.com/bu-ist/responsive-framework) and [Foundation](https://github.com/bu-ist/responsive-foundation/) repositories.
-2. Checkout the `develop` branch in each repository.
-3. Link the Foundation and Framework repositories together using `npm link`.
-4. Run the `grunt` command to automatically re-generate static assets as you work.
+2. Determine the branch to checkout:
+  - Checkout the `develop` branch in each repository if working on the latest version. 
+  - If working on an update to an older release of Foundation such as 3x, or 4x the `develop` branch is no longer appropriate as it is farther ahead. Instead you'll need to create a branch from a previous release, such as from a tag. This will require using `git` on the command line as `Tower` does not appear to have a way of creating that. 
+3. Determine the version of `node` that must be used. Use `nvm` (Node Version Manager) to switch node to the correct version in both repos. The version of node used differs for different versions of Responsive Framework and Responsive Foundation. It is critical that both repositories are using the same version of node for `npm link` to function as the symlinks created are stored globally for each version when using `nvm`. 
+4. Link the Foundation and Framework repositories together using `npm link`. See: [NPM Link Guide](#)
+5. Run the `grunt` command to automatically re-generate static assets as you work.
 
-Note that these steps assume that you have installed Node, Grunt and Bower as detailed in the [Getting Started guide](https://github.com/bu-ist/responsive-framework/wiki/Getting-Started).
+Note that these steps assume that you have installed Node, and Grunt ~~and Bower~~ as detailed in the [Getting Started guide](https://github.com/bu-ist/responsive-framework/wiki/Getting-Started).
 
 #### Clone Responsive Framework
 
