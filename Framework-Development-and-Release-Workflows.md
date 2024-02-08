@@ -24,6 +24,9 @@ This guide details the development and release workflows put in place to help ma
 
 ## Development Workflow
 
+### Determine which version of Responsive Foundation
+Different versions of Foundation are used in different versions of the Framework, child themes, and Responsive Child Stater. When starting development, determine which version of Foundation you need to update. See: https://github.com/bu-ist/responsive-foundation/wiki/Responsive-Foundation-Versions
+
 All new development for Foundation and Framework occur in the `develop` branches, or in [specialized topic branches](http://www.git-tower.com/learn/ebook/mac/branching-merging/branching-workflows) that are merged into `develop`. These changes should get pushed via SFTP to the Responsi development sandbox:
 
 * __URL__: http://id-responsi.cms-devl.bu.edu
