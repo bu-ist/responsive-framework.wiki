@@ -63,6 +63,13 @@ In Tower, go to your Repositories pane, and hit "Clone". Enter your SSH URL in t
 
 If you don't have anything under SSH-Keyfile, now is a good time to [generate that SSH key](https://help.github.com/articles/generating-ssh-keys/). You can check if you have an SSH key [here](https://github.com/settings/keys).
 
+**_Error: Host Key Verification Failed._**
+
+If you're still having issues after following the process for setting up your SSH key, try running the following in your terminal to add github to your systems SSH Known Hosts list:
+```
+ssh-keyscan -t rsa github.com >> ~/.ssh/known_hosts
+```
+
 Once you have everything as you like it, go ahead and hit clone.
 
 > **Why can't I use the https URL?** Security, yo.
